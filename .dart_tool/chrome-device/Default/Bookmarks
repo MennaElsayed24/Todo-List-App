@@ -1,0 +1,105 @@
+{
+   "checksum": "ac218321b529f577e767aac99c385873",
+   "roots": {
+      "bookmark_bar": {
+         "children": [ {
+            "children": [ {
+               "date_added": "13342637397684454",
+               "date_last_used": "0",
+               "guid": "009e43ba-7498-4ffa-b814-6c7d4f62dc7a",
+               "id": "13",
+               "name": "Dell Auction",
+               "show_icon": false,
+               "source": "import_fre",
+               "type": "url",
+               "url": "http://www.dellauction.com/",
+               "visit_count": 0
+            }, {
+               "date_added": "13342637397684454",
+               "date_last_used": "0",
+               "guid": "1513f661-239f-44f7-803e-3610dffcca61",
+               "id": "14",
+               "name": "Dell",
+               "show_icon": false,
+               "source": "import_fre",
+               "type": "url",
+               "url": "http://www1.euro.dell.com/content/default.aspx?c=ae&l=ar&s=gen",
+               "visit_count": 0
+            }, {
+               "date_added": "13342637397691963",
+               "date_last_used": "0",
+               "guid": "dbb862d1-6f6a-49e2-94f5-c1da95c34839",
+               "id": "15",
+               "name": "Support.Dell.Com",
+               "show_icon": false,
+               "source": "import_fre",
+               "type": "url",
+               "url": "http://www.dell.com/support/home",
+               "visit_count": 0
+            } ],
+            "date_added": "13421347004889823",
+            "date_last_used": "0",
+            "date_modified": "13421347016286963",
+            "guid": "dfbbb52c-ed99-4118-9b03-11f40b29c269",
+            "id": "12",
+            "name": "Dell",
+            "source": "unknown",
+            "type": "folder"
+         }, {
+            "date_added": "13421347001821444",
+            "date_last_used": "0",
+            "guid": "64661e68-6237-4890-aeba-976058c9d4d1",
+            "id": "7",
+            "name": "McAfee Security",
+            "show_icon": false,
+            "source": "oem_preload",
+            "type": "url",
+            "url": "https://www.mcafee.com/consumer/v/browserfav/dell.html",
+            "visit_count": 0
+         } ],
+         "date_added": "13421347001478387",
+         "date_last_used": "0",
+         "date_modified": "13421347016286578",
+         "guid": "0bc5d13f-2cba-5d74-951f-3f233fe6c908",
+         "id": "1",
+         "name": "Favorites bar",
+         "source": "unknown",
+         "type": "folder"
+      },
+      "other": {
+         "children": [  ],
+         "date_added": "13421347001478387",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "82b081ec-3dd3-529c-8475-ab6c344590dd",
+         "id": "2",
+         "name": "Other favorites",
+         "source": "unknown",
+         "type": "folder"
+      },
+      "synced": {
+         "children": [  ],
+         "date_added": "13421347001478387",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "4cf2e351-0e85-532b-bb37-df045d8f8d0f",
+         "id": "3",
+         "name": "Mobile favorites",
+         "source": "unknown",
+         "type": "folder"
+      },
+      "workspaces_v2": {
+         "children": [  ],
+         "date_added": "13421347001478387",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "75aa6670-344f-549d-b742-660f029506ab",
+         "id": "5",
+         "name": "Workspaces",
+         "source": "unknown",
+         "type": "folder"
+      }
+   },
+   "sync_metadata": "CjEKDgiIgQISCMp54UiaAQAAEgAqGG5QU1p3dmxwZ2dvamkrbDBRSHM2N2c9PUgDoAYHEo4BCAUSiQEKHHdSQnJaTCs2UEE5YXZLZ2pOUDdKWERMY2Z2cz0SJDkzNmYyZjdhLWNlMmEtNWQ2OS1iZWEwLWUzNjk0NGMzNjJlNBgAIAAoADDJ84XHpDM4j/SFx6QzQI/0hcekM0ocbm14NjVzUUR2eEk4VGdFZXYrQStudHRvU240PVoAZQAAAADCPgJgABKsAQgOEqcBChw2QWk0bUhZU0tRcjEvQkRQWEIvUjM2Qjg0eFE9EiQxNTEzZjY2MS0yMzlmLTQ0ZjctODAzZS0zNjEwZGZmY2NhNjEYACAAKAAw38Tdl7YxOK3L3Ze2MUCty92XtjFKHFkvSy9CcWEyNjFVU0NaZ2UrNDlFdWhmT3FjND1aHiIcWk5vdzNrVzBrWk0yb1RxTGpyc0tRWU4zd2hzPWUAAAAAwj4CYAISrAEIDRKnAQocRUpQSDQxbi95SVlkVjcwZnpRT0RTMzU1Nk5nPRIkMDA5ZTQzYmEtNzQ5OC00ZmZhLWI4MTQtNmM3ZDRmNjJkYzdhGAAgACgAMN7E3Ze2MTiDy92XtjFAg8vdl7YxShxpbFFGT3FNOTB5VWpZV2FPdW1XbkZaT003Tkk9Wh4iHFhYcDVWVU5MSzRqRzEyRTZWemt6R0VGVUtjdz1lAAAAAMI+AmACEqwBCA8SpwEKHHRLWU9VSEpPZlpxWmZNOUU0T0lvdmYxc3RUaz0SJGRiYjg2MmQxLTZmNmEtNDllMi05NGY1LWMxZGE5NWMzNDgzORgAIAAoADDgxN2XtjE4z8vdl7YxQM/L3Ze2MUocT0JWeWRyWGF6T3ZKMVM4V3FYRUtVSWw2T0ZNPVoeIhxyUStveDF3MnkxVEk5Sk9LNGd5dE54dmduVE09ZQAAAADCPgJgAhKsAQgMEqcBChx5NGFzK20wRG9CTXR1REdLRUZNYWtsQWlYU2c9EiRkZmJiYjUyYy1lZDk5LTQxMTgtOWIwMy0xMWY0MGIyOWMyNjkYACAAKAAw3cTdl7YxOODK3Ze2MUDgyt2XtjFKHC9ScVoveUd1d0FBUHRzYTluVnBHelRCcHNIOD1aHiIcN3M4VHlSMWZqTllVRGdQdHZzVDViN29wWHA4PWUAAAAAwj4CYAASjgEIAhKJAQocWWNTVG9udkVTUHdxQ3M0TDJjclZodjY4TDk4PRIkZDFmYjkwOGEtNjg5Yy01YmRlLWI5OTItNzZlODdmMDE1MzQ1GAAgACgAMNPyv9mdLzjJmv7O8y9AyZr+zvMvShxvUFZraHdCUmJWNjVLQ1dSMitJT05IV29PdTg9WgBlAAAAAMI+AmAAEo4BCAESiQEKHHl4Si82ZnZrZWNyN2twNUVRekI0dFdMcGRiRT0SJDkzMzYxMmRiLTQxYjgtNWUzZC1hMjFjLTg5YzliNzZmNzgwOBgAIAAoADDT8r/ZnS84mpr+zvMvQJqa/s7zL0ocYVJDV0xnaEY5YjVJbnFLSUR2dUovanZRa0ZjPVoAZQAAAADCPgJgABKOAQgDEokBChxuamdEdTg4ZUNydlhwODZwRDdmSEdjcUZwODg9EiQ0NThiYWJmYi1iY2IzLTU1OTAtYTEzOC1mMjhhZjA5OWQ3NmIYACAAKAAw0/K/2Z0vOPuZ/s7zL0D7mf7O8y9KHHl6TkIwMWNuNTRBN2NSVTB1VCsvUGdtVHRVbz1aAGUAAAAAwj4CYAAwADgA",
+   "version": 1
+}
